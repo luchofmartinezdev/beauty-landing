@@ -1,0 +1,8 @@
+<app-header [businessName]="businessName" [bookAppointment]="bookAppointment.bind(this)"></app-header>
+<main>
+  <app-hero [bookAppointment]="bookAppointment.bind(this)"></app-hero>
+  <app-services [services]="services" [bookAppointment]="bookAppointment.bind(this)"></app-services>
+</main>
+<app-footer [businessName]="businessName"></app-footer>
+<app-floating-button [bookAppointment]="bookAppointment.bind(this)"></app-floating-button>
+<router-outlet></router-outlet>

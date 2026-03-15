@@ -1,0 +1,29 @@
+<!-- Sección de Servicios Zen -->
+<section id="servicios" class="py-32 bg-[#fefae0]">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8">
+    <div class="flex flex-col items-center text-center mb-24">
+      <span class="earth-text uppercase tracking-widest text-xs mb-6">Nuestros Rituales</span>
+      <h2 class="text-5xl lg:text-6xl font-display text-[#432818]">Renueva tu Energía</h2>
+      <div class="w-16 h-1 bg-[#6b705c]/20 rounded-full mt-10"></div>
+    </div>
+
+    <div class="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+      <!-- Iteración sobre los servicios -->
+      <div *ngFor="let service of services" class="zen-card group">
+        <div class="text-6xl mb-10 opacity-70 group-hover:scale-110 transition-transform duration-700 block">
+          {{ service.image }}
+        </div>
+        <p class="earth-text text-[10px] mb-4 opacity-70 uppercase tracking-widest">{{ service.category }}</p>
+        <h3 class="text-2xl font-display text-[#432818] mb-6">{{ service.title }}</h3>
+        <p class="text-[#432818]/60 text-base leading-relaxed mb-10 font-light">{{ service.description }}</p>
+        
+        <div class="flex items-center justify-between mt-auto">
+          <span class="text-xl font-bold text-[#432818]/80">{{ service.price }}</span>
+          <button (click)="bookAppointment(service.title)" class="bg-[#6b705c]/10 text-[#6b705c] px-6 py-2 rounded-full text-xs font-bold hover:bg-[#6b705c] hover:text-white transition-all">
+            RESERVAR
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

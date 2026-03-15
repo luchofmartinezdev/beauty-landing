@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #6b705c; /* Olive Green */
+  --color-brand-primary-hover: #a5a58d;
+  --color-brand-secondary: #f0ead2; /* Parchment */
+  --color-brand-accent: #dde5b6; /* Soft Leaf */
+  
+  --font-display: "Quicksand", sans-serif;
+  --font-body: "Nunito", sans-serif;
+}
+
+/* Nature & Zen Global Styles */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+body {
+  @apply bg-[#fefae0] text-[#432818] antialiased;
+}
+
+@utility zen-border {
+  @apply border border-[#6b705c]/20;
+}
+
+@utility zen-btn {
+  @apply px-10 py-4 bg-brand-primary text-white rounded-full font-semibold tracking-wide transition-all duration-500 hover:bg-brand-primary-hover hover:shadow-lg hover:shadow-brand-primary/20;
+}
+
+@utility zen-card {
+  @apply bg-white/60 backdrop-blur-sm p-10 rounded-[2rem] zen-border hover:bg-white transition-all duration-700;
+}
+
+@utility earth-text {
+  @apply text-[#6b705c] font-semibold tracking-wide;
+}
+
+
+

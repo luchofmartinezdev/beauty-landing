@@ -1,0 +1,20 @@
+<!-- Navbar Zen -->
+<nav class="fixed w-full z-50 bg-[#fefae0]/80 backdrop-blur-md">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8">
+    <div class="flex justify-between h-20 items-center">
+      <div class="shrink-0">
+        <span class="text-xl font-display font-bold tracking-tight text-[#6b705c]">{{ businessName }}</span>
+      </div>
+      <div class="hidden md:flex space-x-10">
+        <a href="#inicio" class="text-[#432818]/70 hover:text-[#6b705c] transition-colors text-sm font-medium">Equilibrio</a>
+        <a href="#servicios" class="text-[#432818]/70 hover:text-[#6b705c] transition-colors text-sm font-medium">Tratamientos</a>
+        <a href="#contacto" class="text-[#432818]/70 hover:text-[#6b705c] transition-colors text-sm font-medium">Ubicación</a>
+      </div>
+      <div>
+        <button (click)="bookAppointment()" class="px-6 py-2 bg-[#6b705c] text-white rounded-full text-sm font-bold hover:bg-[#a5a58d] transition-all duration-300">
+          RESERVAR CITA
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
