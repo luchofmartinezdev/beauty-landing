@@ -1,28 +1,38 @@
-<!-- Sección de Servicios Zen -->
-<section id="servicios" class="py-32 bg-[#fefae0]">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8">
-    <div class="flex flex-col items-center text-center mb-24">
-      <span class="earth-text uppercase tracking-widest text-xs mb-6">Nuestros Rituales</span>
-      <h2 class="text-5xl lg:text-6xl font-display text-[#432818]">Renueva tu Energía</h2>
-      <div class="w-16 h-1 bg-[#6b705c]/20 rounded-full mt-10"></div>
+<!-- Services Pop -->
+<section id="servicios" class="py-32 bg-slate-50 relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 relative">
+    <div class="text-left mb-20">
+      <h2 class="text-xs font-black tracking-[0.3em] text-brand-secondary uppercase mb-4">¿Lista para el cambio?</h2>
+      <p class="text-5xl md:text-7xl font-black text-slate-900 tracking-tighter">
+        Nuestros <span class="gradient-text italic">Servicios Pop</span>
+      </p>
     </div>
 
-    <div class="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+    <div class="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
       <!-- Iteración sobre los servicios -->
-      <div *ngFor="let service of services" class="zen-card group">
-        <div class="text-6xl mb-10 opacity-70 group-hover:scale-110 transition-transform duration-700 block">
-          {{ service.image }}
+      <div *ngFor="let service of services" class="vibrant-card group">
+        <div class="h-64 bg-slate-100 mb-8 rounded-3xl flex items-center justify-center text-8xl group-hover:scale-105 transition-transform duration-500 bg-gradient-to-br from-slate-50 to-slate-100 relative overflow-hidden">
+          <div class="absolute inset-0 opacity-0 group-hover:opacity-10 vibrant-gradient transition-opacity duration-500"></div>
+          <span class="relative z-10">{{ service.image }}</span>
         </div>
-        <p class="earth-text text-[10px] mb-4 opacity-70 uppercase tracking-widest">{{ service.category }}</p>
-        <h3 class="text-2xl font-display text-[#432818] mb-6">{{ service.title }}</h3>
-        <p class="text-[#432818]/60 text-base leading-relaxed mb-10 font-light">{{ service.description }}</p>
         
-        <div class="flex items-center justify-between mt-auto">
-          <span class="text-xl font-bold text-[#432818]/80">{{ service.price }}</span>
-          <button (click)="bookAppointment(service.title)" class="bg-[#6b705c]/10 text-[#6b705c] px-6 py-2 rounded-full text-xs font-bold hover:bg-[#6b705c] hover:text-white transition-all">
-            RESERVAR
-          </button>
+        <div class="relative z-10">
+          <span class="neon-tag mb-4 inline-block font-black text-[10px]">{{ service.category }}</span>
+          <h3 class="text-2xl font-black text-slate-900 mb-4 group-hover:text-brand-primary transition-colors">{{ service.title }}</h3>
+          <p class="text-slate-500 font-medium leading-relaxed mb-8">{{ service.description }}</p>
+          
+          <div class="flex items-center justify-between pt-8 border-t border-slate-100">
+            <span class="text-3xl font-black text-slate-900 tracking-tighter">{{ service.price }}</span>
+            <button (click)="bookAppointment(service.title)" class="w-14 h-14 rounded-2xl bg-slate-900 text-white flex items-center justify-center hover:bg-brand-secondary transition-all hover:scale-110 shadow-lg shadow-slate-200">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M12 4v16m8-8H4"></path>
+              </svg>
+            </button>
+          </div>
         </div>
+        
+        <!-- Hover Background Accent -->
+        <div class="absolute -right-20 -bottom-20 w-40 h-40 bg-brand-primary/5 rounded-full group-hover:scale-[3] transition-transform duration-700"></div>
       </div>
     </div>
   </div>

@@ -1,35 +1,51 @@
-<footer id="contacto" class="bg-[#f0ead2] pt-32 pb-16 border-t border-[#6b705c]/10 text-[#432818]">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+<footer id="contacto" class="bg-slate-900 pt-32 pb-16 text-white relative overflow-hidden">
+  <!-- Decorative Accent -->
+  <div class="absolute top-0 left-0 w-full h-2 vibrant-gradient"></div>
+  
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-20 mb-32">
       <div class="col-span-1 md:col-span-2">
-        <span class="text-3xl font-display font-bold text-[#6b705c] mb-8 block">{{ businessName }}</span>
-        <p class="text-[#432818]/60 max-w-sm leading-loose font-light italic">
-          "La naturaleza no se apresura, y sin embargo, todo se logra." — Tu refugio para reconectar y florecer.
+        <span class="text-5xl font-black gradient-text italic mb-8 block tracking-tighter">{{ businessName }}</span>
+        <p class="text-slate-400 max-w-sm text-lg leading-relaxed font-medium">
+          Redefiniendo el concepto de belleza con energía, color y técnica de vanguardia.
         </p>
+        <div class="flex gap-6 mt-12">
+          <!-- Mock Social Icons -->
+          <div class="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-brand-primary transition-all cursor-pointer">📸</div>
+          <div class="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-brand-secondary transition-all cursor-pointer">📱</div>
+        </div>
       </div>
-
+      
       <div>
-        <span class="earth-text text-[10px] uppercase tracking-widest mb-8 block">Explora</span>
-        <ul class="space-y-4 text-sm font-medium text-[#432818]/70">
-          <li><a href="#inicio" class="hover:text-[#6b705c] transition-colors">Equilibrio</a></li>
-          <li><a href="#servicios" class="hover:text-[#6b705c] transition-colors">Tratamientos</a></li>
-          <li><a href="#contacto" class="hover:text-[#6b705c] transition-colors">Ubicación</a></li>
+        <h4 class="text-xs font-black uppercase tracking-[0.3em] text-white/40 mb-10">Explora</h4>
+        <ul class="space-y-6">
+          <li><a href="#inicio" class="text-lg font-bold hover:text-brand-accent transition-colors">Studio</a></li>
+          <li><a href="#servicios" class="text-lg font-bold hover:text-brand-accent transition-colors">Servicios</a></li>
+          <li><a href="#contacto" class="text-lg font-bold hover:text-brand-accent transition-colors">Turnos</a></li>
         </ul>
       </div>
-
+      
       <div>
-        <span class="earth-text text-[10px] uppercase tracking-widest mb-8 block">Contacto</span>
-        <div class="text-[#432818]/70 text-sm space-y-4 font-medium">
-          <p>📍 Av. Principal 1234, CABA</p>
-          <p>📞 +54 9 11 1234 5678</p>
-        </div>
+        <h4 class="text-xs font-black uppercase tracking-[0.3em] text-white/40 mb-10">Visítanos</h4>
+        <ul class="space-y-6 text-slate-400 font-medium">
+          <li class="flex items-start">
+             <span class="mr-4 text-brand-secondary">📍</span> 
+             Av. Santa Fe 3200, <br>Palermo, CABA
+          </li>
+          <li class="flex items-center">
+             <span class="mr-4 text-brand-secondary">📞</span> 
+             +54 9 11 1234 5678
+          </li>
+        </ul>
       </div>
     </div>
     
-    <div class="pt-12 border-t border-[#6b705c]/10 text-center">
-      <p class="text-[10px] tracking-widest font-bold uppercase text-[#6b705c]/40">
-        &copy; 2026 {{ businessName }}. BIENESTAR NATURAL.
-      </p>
+    <div class="pt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+      <p class="text-slate-500 font-bold text-sm tracking-widest uppercase">&copy; 2026 {{ businessName }}. All rights reserved.</p>
+      <div class="flex gap-10">
+         <span class="text-slate-500 font-bold text-xs uppercase tracking-widest cursor-pointer hover:text-white">Privacy</span>
+         <span class="text-slate-500 font-bold text-xs uppercase tracking-widest cursor-pointer hover:text-white">Terms</span>
+      </div>
     </div>
   </div>
 </footer>

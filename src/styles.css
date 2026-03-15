@@ -1,16 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-primary: #6b705c; /* Olive Green */
-  --color-brand-primary-hover: #a5a58d;
-  --color-brand-secondary: #f0ead2; /* Parchment */
-  --color-brand-accent: #dde5b6; /* Soft Leaf */
+  --color-brand-primary: #8b5cf6;
+  --color-brand-primary-hover: #7c3aed;
+  --color-brand-secondary: #ec4899;
+  --color-brand-accent: #06b6d4;
+  --color-brand-bg: #ffffff;
   
-  --font-display: "Quicksand", sans-serif;
-  --font-body: "Nunito", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
 }
 
-/* Nature & Zen Global Styles */
+/* Vibrant & Pop Global Styles */
 html {
   scroll-behavior: smooth;
   font-family: var(--font-body);
@@ -18,29 +19,49 @@ html {
 
 h1, h2, h3, h4, .font-display {
   font-family: var(--font-display);
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 body {
-  @apply bg-[#fefae0] text-[#432818] antialiased;
+  @apply bg-white text-slate-900 antialiased;
 }
 
-@utility zen-border {
-  @apply border border-[#6b705c]/20;
+@utility vibrant-gradient {
+  @apply bg-gradient-to-br from-[#8b5cf6] via-[#ec4899] to-[#06b6d4];
 }
 
-@utility zen-btn {
-  @apply px-10 py-4 bg-brand-primary text-white rounded-full font-semibold tracking-wide transition-all duration-500 hover:bg-brand-primary-hover hover:shadow-lg hover:shadow-brand-primary/20;
+@utility gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#8b5cf6] via-[#ec4899] to-[#06b6d4];
 }
 
-@utility zen-card {
-  @apply bg-white/60 backdrop-blur-sm p-10 rounded-[2rem] zen-border hover:bg-white transition-all duration-700;
+@utility vibrant-btn {
+  @apply px-10 py-5 bg-gradient-to-r from-[#8b5cf6] to-[#ec4899] text-white rounded-2xl font-bold uppercase tracking-widest transition-all duration-300 hover:scale-105 hover:shadow-[0_20px_40px_rgba(236,72,153,0.3)] active:scale-95;
 }
 
-@utility earth-text {
-  @apply text-[#6b705c] font-semibold tracking-wide;
+@utility vibrant-card {
+  @apply bg-white border-2 border-slate-100 p-8 rounded-[2.5rem] shadow-xl transition-all duration-500 hover:border-brand-secondary hover:-translate-y-3 hover:shadow-2xl overflow-hidden relative;
 }
 
+@utility neon-tag {
+  @apply px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest text-[#8b5cf6] bg-[#8b5cf6]/10;
+}
 
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
 
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
