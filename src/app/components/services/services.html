@@ -1,27 +1,30 @@
-<!-- Sección de Servicios Zen -->
-<section id="servicios" class="py-32 bg-[#fefae0]">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8">
-    <div class="flex flex-col items-center text-center mb-24">
-      <span class="earth-text uppercase tracking-widest text-xs mb-6">Nuestros Rituales</span>
-      <h2 class="text-5xl lg:text-6xl font-display text-[#432818]">Renueva tu Energía</h2>
-      <div class="w-16 h-1 bg-[#6b705c]/20 rounded-full mt-10"></div>
+<!-- Services Ethereal -->
+<section id="servicios" class="py-40 bg-[#fef1f1] relative">
+  <div class="max-w-7xl mx-auto px-8 relative">
+    <div class="text-center mb-32">
+      <h2 class="text-xs tracking-[0.4em] text-brand-primary uppercase mb-6 font-medium">Nuestros Rituales</h2>
+      <p class="text-5xl md:text-7xl font-display text-[#5e503f] italic">Cuidado Conciente</p>
     </div>
 
-    <div class="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+    <div class="grid gap-16 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
       <!-- Iteración sobre los servicios -->
-      <div *ngFor="let service of services" class="zen-card group">
-        <div class="text-6xl mb-10 opacity-70 group-hover:scale-110 transition-transform duration-700 block">
-          {{ service.image }}
+      <div *ngFor="let service of services" class="soft-card group">
+        <div class="h-64 bg-white/20 rounded-[2.5rem] mb-10 flex items-center justify-center text-7xl group-hover:scale-105 transition-all duration-1000 border border-white/40">
+          <span class="filter drop-shadow-2xl opacity-80 group-hover:opacity-100 transition-opacity">{{ service.image }}</span>
         </div>
-        <p class="earth-text text-[10px] mb-4 opacity-70 uppercase tracking-widest">{{ service.category }}</p>
-        <h3 class="text-2xl font-display text-[#432818] mb-6">{{ service.title }}</h3>
-        <p class="text-[#432818]/60 text-base leading-relaxed mb-10 font-light">{{ service.description }}</p>
         
-        <div class="flex items-center justify-between mt-auto">
-          <span class="text-xl font-bold text-[#432818]/80">{{ service.price }}</span>
-          <button (click)="bookAppointment(service.title)" class="bg-[#6b705c]/10 text-[#6b705c] px-6 py-2 rounded-full text-xs font-bold hover:bg-[#6b705c] hover:text-white transition-all">
-            RESERVAR
-          </button>
+        <div class="text-center">
+          <span class="text-[9px] tracking-[0.3em] font-medium text-brand-primary/60 uppercase mb-4 block">{{ service.category }}</span>
+          <h3 class="text-3xl font-display italic text-[#5e503f] mb-6">{{ service.title }}</h3>
+          <p class="text-sm font-light text-[#5e503f]/60 leading-relaxed mb-10 h-12">{{ service.description }}</p>
+          
+          <div class="flex flex-col items-center gap-6 pt-10 border-t border-brand-primary/5">
+            <span class="text-2xl font-light text-brand-primary italic">{{ service.price }}</span>
+            <button (click)="bookAppointment(service.title)" 
+                    class="text-xs tracking-[0.2em] font-semibold text-[#5e503f] uppercase hover:text-brand-primary transition-all cursor-pointer">
+              Reservar Ritual
+            </button>
+          </div>
         </div>
       </div>
     </div>

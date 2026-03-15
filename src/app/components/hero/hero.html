@@ -1,26 +1,34 @@
-<!-- Hero Section Zen -->
-<section id="inicio" class="relative bg-brand-secondary pt-48 pb-32 lg:pt-60 lg:pb-52 overflow-hidden">
-  <!-- Organic Shapes -->
-  <div class="absolute -top-20 -right-20 w-[600px] h-[600px] bg-brand-accent/30 rounded-full blur-[100px]"></div>
-  <div class="absolute -bottom-20 -left-20 w-[500px] h-[500px] bg-[#dde5b6]/20 rounded-full blur-[100px]"></div>
+<!-- Hero Ethereal -->
+<section id="inicio" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden ethereal-gradient">
+  <!-- Glowing Orbs -->
+  <div class="absolute top-[10%] left-[20%] w-[500px] h-[500px] bg-white rounded-full blur-[120px] opacity-40 animate-soft-pulse"></div>
+  <div class="absolute bottom-[20%] right-[10%] w-[400px] h-[400px] bg-brand-pink rounded-full blur-[100px] opacity-30 animate-slow-float"></div>
 
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 relative z-10">
-    <div class="flex flex-col items-center text-center">
-      <span class="earth-text uppercase tracking-widest text-xs mb-8">Conecta con tu esencia</span>
-      <h1 class="text-6xl lg:text-8xl font-display font-medium text-[#432818] mb-12 leading-[1.1]">
-        Encuentra tu paz <br> <span class="italic text-[#6b705c] font-light">interior.</span>
-      </h1>
-      <p class="max-w-2xl text-[#432818]/60 text-lg leading-relaxed mb-16 font-light">
-        Un espacio dedicado al bienestar integral, donde la naturaleza y el cuidado personal se funden en una experiencia única de relajación.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-6">
-        <button (click)="bookAppointment()" class="zen-btn">
-          AGENDAR TU EXPERIENCIA
-        </button>
-        <a href="#servicios" class="px-10 py-4 bg-white/40 border-2 border-[#6b705c]/10 text-[#6b705c] rounded-full font-bold tracking-wide transition-all duration-300 hover:border-[#6b705c] flex items-center justify-center">
-          DESCUBRIR RITUALES
-        </a>
-      </div>
+  <div class="max-w-7xl mx-auto px-8 relative text-center">
+    <div class="mb-10 inline-block px-6 py-2 rounded-full bg-white/30 backdrop-blur-sm border border-white/40 text-[10px] tracking-[0.3em] text-brand-primary uppercase">
+      Cuidado para el Alma y la Piel
+    </div>
+    
+    <h1 class="text-6xl md:text-9xl font-display leading-tight mb-10 text-[#5e503f]">
+      Siente la <span class="italic font-light opacity-60">levedad</span><br>
+      de tu <span class="text-brand-primary">esencia</span>
+    </h1>
+    
+    <p class="max-w-2xl mx-auto text-lg md:text-xl text-[#5e503f]/70 font-light leading-relaxed mb-16 italic">
+      Un refugio de serenidad donde cada detalle está diseñado para elevar tu belleza natural a un estado de paz absoluta.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row justify-center gap-8">
+      <button (click)="bookAppointment()" class="soft-btn">
+        Comenzar Transformación
+      </button>
+      <a href="#servicios" class="px-10 py-4 text-brand-primary/60 font-medium tracking-widest uppercase hover:text-brand-primary transition-all flex items-center justify-center cursor-pointer">
+        Descubrir Rituales
+      </a>
     </div>
   </div>
+  
+  <!-- Floating Elements -->
+  <div class="absolute top-1/4 left-10 text-4xl opacity-20 animate-slow-float">✨</div>
+  <div class="absolute bottom-1/3 right-20 text-5xl opacity-20 animate-slow-float [animation-delay:3s]">🌸</div>
 </section>

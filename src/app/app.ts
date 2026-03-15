@@ -24,7 +24,7 @@ interface Service {
   styleUrls: ['./app.css']
 })
 export class AppComponent {
-  businessName = 'Estética Lumière';
+  businessName = 'Aura Esthétique';
   phoneNumber = '5491112345678'; // REEMPLAZAR con tu número real
 
   services: Service[] = [

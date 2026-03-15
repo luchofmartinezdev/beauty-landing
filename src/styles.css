@@ -1,46 +1,64 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-primary: #6b705c; /* Olive Green */
-  --color-brand-primary-hover: #a5a58d;
-  --color-brand-secondary: #f0ead2; /* Parchment */
-  --color-brand-accent: #dde5b6; /* Soft Leaf */
+  --color-brand-primary: #d4a373; /* Muted Gold/Tan */
+  --color-brand-secondary: #faedcd; /* Cream */
+  --color-brand-accent: #ccd5ae; /* Soft Sage */
+  --color-brand-pink: #fef1f1; /* Ultra Soft Pink */
   
-  --font-display: "Quicksand", sans-serif;
-  --font-body: "Nunito", sans-serif;
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Montserrat", sans-serif;
 }
 
-/* Nature & Zen Global Styles */
+/* Dreamy & Ethereal Global Styles */
 html {
   scroll-behavior: smooth;
   font-family: var(--font-body);
+  background-color: #fef1f1;
 }
 
 h1, h2, h3, h4, .font-display {
   font-family: var(--font-display);
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-style: italic;
+  font-weight: 300;
 }
 
 body {
-  @apply bg-[#fefae0] text-[#432818] antialiased;
+  @apply bg-[#fef1f1] text-[#5e503f] antialiased;
 }
 
-@utility zen-border {
-  @apply border border-[#6b705c]/20;
+/* Soft Utility Classes */
+@utility soft-glass {
+  @apply bg-white/40 backdrop-blur-xl border-b border-white/30 shadow-[0_8px_32px_rgba(212,163,115,0.05)];
 }
 
-@utility zen-btn {
-  @apply px-10 py-4 bg-brand-primary text-white rounded-full font-semibold tracking-wide transition-all duration-500 hover:bg-brand-primary-hover hover:shadow-lg hover:shadow-brand-primary/20;
+@utility soft-card {
+  @apply bg-white/60 backdrop-blur-md rounded-[3rem] p-10 border border-white/40 shadow-sm transition-all duration-1000 hover:shadow-2xl hover:bg-white/80 hover:-translate-y-1;
 }
 
-@utility zen-card {
-  @apply bg-white/60 backdrop-blur-sm p-10 rounded-[2rem] zen-border hover:bg-white transition-all duration-700;
+@utility soft-btn {
+  @apply px-10 py-4 bg-white/80 border border-brand-primary/20 text-brand-primary rounded-full font-medium tracking-widest uppercase transition-all duration-500 hover:bg-brand-primary hover:text-white hover:shadow-xl active:scale-95;
 }
 
-@utility earth-text {
-  @apply text-[#6b705c] font-semibold tracking-wide;
+@utility ethereal-gradient {
+  @apply bg-gradient-to-br from-[#fef1f1] via-[#faedcd] to-[#e9edc9];
 }
 
+@keyframes slow-float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
 
+.animate-slow-float {
+  animation: slow-float 8s ease-in-out infinite;
+}
 
+@keyframes soft-pulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 5s ease-in-out infinite;
+}
