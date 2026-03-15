@@ -1,27 +1,32 @@
-<!-- Sección de Servicios Zen -->
-<section id="servicios" class="py-32 bg-[#fefae0]">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8">
-    <div class="flex flex-col items-center text-center mb-24">
-      <span class="earth-text uppercase tracking-widest text-xs mb-6">Nuestros Rituales</span>
-      <h2 class="text-5xl lg:text-6xl font-display text-[#432818]">Renueva tu Energía</h2>
-      <div class="w-16 h-1 bg-[#6b705c]/20 rounded-full mt-10"></div>
+<!-- Services Japandi -->
+<section id="servicios" class="py-40 bg-white relative">
+  <div class="max-w-7xl mx-auto px-8">
+    <div class="flex flex-col md:flex-row justify-between items-start mb-32 gap-10">
+      <div class="max-w-2xl">
+        <h2 class="text-xs font-bold tracking-[0.5em] text-[#b4a697] uppercase mb-6">Nuestra Selección</h2>
+        <p class="text-5xl md:text-7xl font-display">Tratamientos <span class="font-normal italic">Esenciales</span></p>
+      </div>
+      <div class="wood-accent md:mt-16"></div>
     </div>
 
-    <div class="grid gap-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
-      <!-- Iteración sobre los servicios -->
-      <div *ngFor="let service of services" class="zen-card group">
-        <div class="text-6xl mb-10 opacity-70 group-hover:scale-110 transition-transform duration-700 block">
+    <div class="grid gap-px bg-[#eaddcf] grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border border-[#eaddcf]">
+      <!-- Iteración sobre los servicios - Japandi Grid Style -->
+      <div *ngFor="let service of services" class="bg-white p-12 hover:bg-[#f8f5f2] transition-all duration-700 group">
+        <div class="text-6xl mb-12 opacity-80 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0">
           {{ service.image }}
         </div>
-        <p class="earth-text text-[10px] mb-4 opacity-70 uppercase tracking-widest">{{ service.category }}</p>
-        <h3 class="text-2xl font-display text-[#432818] mb-6">{{ service.title }}</h3>
-        <p class="text-[#432818]/60 text-base leading-relaxed mb-10 font-light">{{ service.description }}</p>
         
-        <div class="flex items-center justify-between mt-auto">
-          <span class="text-xl font-bold text-[#432818]/80">{{ service.price }}</span>
-          <button (click)="bookAppointment(service.title)" class="bg-[#6b705c]/10 text-[#6b705c] px-6 py-2 rounded-full text-xs font-bold hover:bg-[#6b705c] hover:text-white transition-all">
-            RESERVAR
-          </button>
+        <div>
+          <h3 class="text-2xl font-display mb-6">{{ service.title }}</h3>
+          <p class="text-sm font-light text-[#4a443e]/70 leading-relaxed mb-10 h-16">{{ service.description }}</p>
+          
+          <div class="flex flex-col gap-6 pt-10 border-t border-[#eaddcf]">
+            <span class="text-xl font-medium text-[#3b3631]">{{ service.price }}</span>
+            <button (click)="bookAppointment(service.title)" 
+                    class="text-xs font-bold tracking-widest text-[#3b3631] uppercase border-b-2 border-transparent hover:border-[#3b3631] transition-all w-fit cursor-pointer">
+              Reservar
+            </button>
+          </div>
         </div>
       </div>
     </div>

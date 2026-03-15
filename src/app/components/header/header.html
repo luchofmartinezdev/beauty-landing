@@ -1,18 +1,20 @@
-<!-- Navbar Zen -->
-<nav class="fixed w-full z-50 bg-[#fefae0]/80 backdrop-blur-md">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8">
+<!-- Navbar Japandi -->
+<nav class="fixed w-full z-50 bg-[#f8f5f2]/90 backdrop-blur-md border-b border-[#eaddcf]">
+  <div class="max-w-7xl mx-auto px-8">
     <div class="flex justify-between h-20 items-center">
-      <div class="shrink-0">
-        <span class="text-xl font-display font-bold tracking-tight text-[#6b705c]">{{ businessName }}</span>
+      <div class="shrink-0 flex items-center">
+        <span class="text-xl font-display font-bold tracking-tight text-[#3b3631]">{{ businessName }}</span>
       </div>
-      <div class="hidden md:flex space-x-10">
-        <a href="#inicio" class="text-[#432818]/70 hover:text-[#6b705c] transition-colors text-sm font-medium">Equilibrio</a>
-        <a href="#servicios" class="text-[#432818]/70 hover:text-[#6b705c] transition-colors text-sm font-medium">Tratamientos</a>
-        <a href="#contacto" class="text-[#432818]/70 hover:text-[#6b705c] transition-colors text-sm font-medium">Ubicación</a>
+      <div class="hidden md:flex items-center space-x-12">
+        <a href="#inicio" class="text-sm font-medium text-[#4a443e] hover:text-[#3b3631] transition-colors uppercase tracking-widest">Studio</a>
+        <div class="separator"></div>
+        <a href="#servicios" class="text-sm font-medium text-[#4a443e] hover:text-[#3b3631] transition-colors uppercase tracking-widest">Tratamientos</a>
+        <div class="separator"></div>
+        <a href="#contacto" class="text-sm font-medium text-[#4a443e] hover:text-[#3b3631] transition-colors uppercase tracking-widest">Contacto</a>
       </div>
       <div>
-        <button (click)="bookAppointment()" class="px-6 py-2 bg-[#6b705c] text-white rounded-full text-sm font-bold hover:bg-[#a5a58d] transition-all duration-300">
-          RESERVAR CITA
+        <button (click)="bookAppointment()" class="text-sm font-bold border-b-2 border-[#3b3631] pb-1 hover:text-[#5c534a] hover:border-[#5c534a] transition-all">
+          Reservar Cita
         </button>
       </div>
     </div>

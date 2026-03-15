@@ -1,25 +1,36 @@
-<!-- Hero Section Zen -->
-<section id="inicio" class="relative bg-brand-secondary pt-48 pb-32 lg:pt-60 lg:pb-52 overflow-hidden">
-  <!-- Organic Shapes -->
-  <div class="absolute -top-20 -right-20 w-[600px] h-[600px] bg-brand-accent/30 rounded-full blur-[100px]"></div>
-  <div class="absolute -bottom-20 -left-20 w-[500px] h-[500px] bg-[#dde5b6]/20 rounded-full blur-[100px]"></div>
-
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 relative z-10">
-    <div class="flex flex-col items-center text-center">
-      <span class="earth-text uppercase tracking-widest text-xs mb-8">Conecta con tu esencia</span>
-      <h1 class="text-6xl lg:text-8xl font-display font-medium text-[#432818] mb-12 leading-[1.1]">
-        Encuentra tu paz <br> <span class="italic text-[#6b705c] font-light">interior.</span>
-      </h1>
-      <p class="max-w-2xl text-[#432818]/60 text-lg leading-relaxed mb-16 font-light">
-        Un espacio dedicado al bienestar integral, donde la naturaleza y el cuidado personal se funden en una experiencia única de relajación.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-6">
-        <button (click)="bookAppointment()" class="zen-btn">
-          AGENDAR TU EXPERIENCIA
-        </button>
-        <a href="#servicios" class="px-10 py-4 bg-white/40 border-2 border-[#6b705c]/10 text-[#6b705c] rounded-full font-bold tracking-wide transition-all duration-300 hover:border-[#6b705c] flex items-center justify-center">
-          DESCUBRIR RITUALES
-        </a>
+<!-- Hero Japandi -->
+<section id="inicio" class="relative pt-40 pb-32 lg:pt-56 lg:pb-56 bg-[#f8f5f2] overflow-hidden">
+  <div class="max-w-7xl mx-auto px-8 relative">
+    <div class="flex flex-col lg:flex-row items-center gap-20">
+      <div class="lg:w-1/2 text-left">
+        <div class="wood-accent mb-10"></div>
+        <h1 class="text-6xl md:text-8xl leading-[1.1] mb-10 font-display">
+          La belleza del <br>
+          <span class="font-normal italic">equilibrio.</span>
+        </h1>
+        <p class="text-xl text-[#4a443e]/80 max-w-lg mb-14 leading-relaxed font-light">
+          Inspirados en la simplicidad nórdica y la armonía japonesa. Creamos un espacio de bienestar puro para resaltar tu esencia natural.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-8">
+          <button (click)="bookAppointment()" class="japandi-btn">
+            Agendar Ritual
+          </button>
+          <a href="#servicios" class="px-10 py-5 border border-[#3b3631]/20 rounded-none text-sm font-bold uppercase tracking-widest flex items-center justify-center hover:bg-[#3b3631] hover:text-white transition-all">
+            Descubrir Mas
+          </a>
+        </div>
+      </div>
+      
+      <div class="lg:w-1/2 relative">
+        <div class="aspect-[4/5] bg-[#eaddcf] overflow-hidden relative group">
+          <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-700"></div>
+          <div class="w-full h-full flex items-center justify-center text-[15rem] opacity-20 filter grayscale">🌿</div>
+        </div>
+        <!-- Decorative Overlay -->
+        <div class="absolute -bottom-10 -right-10 bg-white p-12 subtle-border hidden md:block">
+          <p class="text-3xl font-display italic text-[#3b3631]">01.</p>
+          <p class="text-xs font-bold uppercase tracking-[0.3em] mt-4">Pureza Visual</p>
+        </div>
       </div>
     </div>
   </div>
