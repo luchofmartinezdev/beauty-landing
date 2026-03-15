@@ -1,35 +1,40 @@
-<footer id="contacto" class="bg-[#f0ead2] pt-32 pb-16 border-t border-[#6b705c]/10 text-[#432818]">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+<footer id="contacto" class="bg-gray-900 pt-20 pb-10 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
       <div class="col-span-1 md:col-span-2">
-        <span class="text-3xl font-display font-bold text-[#6b705c] mb-8 block">{{ businessName }}</span>
-        <p class="text-[#432818]/60 max-w-sm leading-loose font-light italic">
-          "La naturaleza no se apresura, y sin embargo, todo se logra." — Tu refugio para reconectar y florecer.
+        <span class="text-3xl font-bold gradient-text mb-6 block">{{ businessName }}</span>
+        <p class="text-gray-400 max-w-sm leading-loose">
+          Dedicados a resaltar tu belleza y bienestar con los más altos estándares de calidad y
+          profesionalismo en cada servicio.
         </p>
       </div>
-
       <div>
-        <span class="earth-text text-[10px] uppercase tracking-widest mb-8 block">Explora</span>
-        <ul class="space-y-4 text-sm font-medium text-[#432818]/70">
-          <li><a href="#inicio" class="hover:text-[#6b705c] transition-colors">Equilibrio</a></li>
-          <li><a href="#servicios" class="hover:text-[#6b705c] transition-colors">Tratamientos</a></li>
-          <li><a href="#contacto" class="hover:text-[#6b705c] transition-colors">Ubicación</a></li>
+        <h4
+          class="text-lg font-bold mb-6 font-display uppercase tracking-widest text-brand-primary"
+        >
+          Enlaces
+        </h4>
+        <ul class="space-y-4 text-gray-400">
+          <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+          <li><a href="#servicios" class="hover:text-white transition-colors">Servicios</a></li>
+          <li><a href="#contacto" class="hover:text-white transition-colors">Contacto</a></li>
         </ul>
       </div>
-
       <div>
-        <span class="earth-text text-[10px] uppercase tracking-widest mb-8 block">Contacto</span>
-        <div class="text-[#432818]/70 text-sm space-y-4 font-medium">
-          <p>📍 Av. Principal 1234, CABA</p>
-          <p>📞 +54 9 11 1234 5678</p>
-        </div>
+        <h4
+          class="text-lg font-bold mb-6 font-display uppercase tracking-widest text-brand-primary"
+        >
+          Contacto
+        </h4>
+        <ul class="space-y-4 text-gray-400">
+          <li class="flex items-center"><span class="mr-3">📍</span> Av. Principal 1234, CABA</li>
+          <li class="flex items-center"><span class="mr-3">📞</span> +54 9 11 1234 5678</li>
+          <li class="flex items-center"><span class="mr-3">✉️</span> hola@esteticalumiere.com</li>
+        </ul>
       </div>
     </div>
-    
-    <div class="pt-12 border-t border-[#6b705c]/10 text-center">
-      <p class="text-[10px] tracking-widest font-bold uppercase text-[#6b705c]/40">
-        &copy; 2026 {{ businessName }}. BIENESTAR NATURAL.
-      </p>
+    <div class="pt-10 border-t border-gray-800 text-center text-gray-500 text-sm">
+      <p>&copy; 2026 {{ businessName }}. Todos los derechos reservados.</p>
     </div>
   </div>
 </footer>

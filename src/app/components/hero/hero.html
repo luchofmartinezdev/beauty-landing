@@ -1,24 +1,27 @@
-<!-- Hero Section Zen -->
-<section id="inicio" class="relative bg-brand-secondary pt-48 pb-32 lg:pt-60 lg:pb-52 overflow-hidden">
-  <!-- Organic Shapes -->
-  <div class="absolute -top-20 -right-20 w-[600px] h-[600px] bg-brand-accent/30 rounded-full blur-[100px]"></div>
-  <div class="absolute -bottom-20 -left-20 w-[500px] h-[500px] bg-[#dde5b6]/20 rounded-full blur-[100px]"></div>
+<!-- Hero Section -->
+<section id="inicio" class="relative bg-brand-secondary pt-32 pb-20 lg:pt-52 lg:pb-40 overflow-hidden">
+  <!-- Círculos decorativos -->
+  <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-brand-accent rounded-full blur-3xl opacity-50"></div>
+  <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-pink-200 rounded-full blur-3xl opacity-50"></div>
 
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 relative z-10">
-    <div class="flex flex-col items-center text-center">
-      <span class="earth-text uppercase tracking-widest text-xs mb-8">Conecta con tu esencia</span>
-      <h1 class="text-6xl lg:text-8xl font-display font-medium text-[#432818] mb-12 leading-[1.1]">
-        Encuentra tu paz <br> <span class="italic text-[#6b705c] font-light">interior.</span>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="text-center">
+      <span class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest text-brand-primary uppercase bg-pink-100 rounded-full">
+        BIENVENIDA A TU MOMENTO
+      </span>
+      <h1 class="text-5xl tracking-tight font-extrabold text-gray-900 sm:text-6xl md:text-7xl lg:text-8xl">
+        <span class="block">Resalta tu</span>
+        <span class="block gradient-text">belleza natural</span>
       </h1>
-      <p class="max-w-2xl text-[#432818]/60 text-lg leading-relaxed mb-16 font-light">
-        Un espacio dedicado al bienestar integral, donde la naturaleza y el cuidado personal se funden en una experiencia única de relajación.
+      <p class="mt-8 max-w-2xl mx-auto text-lg text-gray-600 sm:text-xl md:mt-10 leading-relaxed font-light">
+        Expertos en manicuría, pedicuría y estilismo. Un refugio de paz diseñado para que te sientas renovada y espectacular.
       </p>
-      <div class="flex flex-col sm:flex-row gap-6">
-        <button (click)="bookAppointment()" class="zen-btn">
-          AGENDAR TU EXPERIENCIA
+      <div class="mt-12 max-w-md mx-auto sm:flex sm:justify-center md:mt-12 space-x-0 sm:space-x-4">
+        <button (click)="bookAppointment()" class="w-full sm:w-auto px-10 py-4 text-base font-bold rounded-full text-white bg-brand-primary hover:bg-brand-primary-hover shadow-xl shadow-pink-200 transition-all active:scale-95">
+          AGENDAR CITA AHORA
         </button>
-        <a href="#servicios" class="px-10 py-4 bg-white/40 border-2 border-[#6b705c]/10 text-[#6b705c] rounded-full font-bold tracking-wide transition-all duration-300 hover:border-[#6b705c] flex items-center justify-center">
-          DESCUBRIR RITUALES
+        <a href="#servicios" class="mt-4 sm:mt-0 w-full sm:w-auto px-10 py-4 text-base font-bold rounded-full text-brand-primary bg-white border-2 border-brand-primary/10 hover:border-brand-primary/30 transition-all flex items-center justify-center">
+          VER SERVICIOS
         </a>
       </div>
     </div>

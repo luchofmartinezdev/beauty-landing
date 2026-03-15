@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-primary: #6b705c; /* Olive Green */
-  --color-brand-primary-hover: #a5a58d;
-  --color-brand-secondary: #f0ead2; /* Parchment */
-  --color-brand-accent: #dde5b6; /* Soft Leaf */
+  --color-brand-primary: #be185d;
+  --color-brand-primary-hover: #9d174d;
+  --color-brand-secondary: #fdf2f8;
+  --color-brand-accent: #fbcfe8;
   
-  --font-display: "Quicksand", sans-serif;
-  --font-body: "Nunito", sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
 }
 
-/* Nature & Zen Global Styles */
+/* Global Styles */
 html {
   scroll-behavior: smooth;
   font-family: var(--font-body);
@@ -18,29 +18,20 @@ html {
 
 h1, h2, h3, h4, .font-display {
   font-family: var(--font-display);
-  font-weight: 500;
-  letter-spacing: -0.01em;
 }
 
 body {
-  @apply bg-[#fefae0] text-[#432818] antialiased;
+  @apply bg-white text-gray-900 antialiased;
 }
 
-@utility zen-border {
-  @apply border border-[#6b705c]/20;
+.glass-effect {
+  @apply bg-white/80 backdrop-blur-md border-b border-pink-100;
 }
 
-@utility zen-btn {
-  @apply px-10 py-4 bg-brand-primary text-white rounded-full font-semibold tracking-wide transition-all duration-500 hover:bg-brand-primary-hover hover:shadow-lg hover:shadow-brand-primary/20;
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-primary to-pink-500;
 }
 
-@utility zen-card {
-  @apply bg-white/60 backdrop-blur-sm p-10 rounded-[2rem] zen-border hover:bg-white transition-all duration-700;
-}
-
-@utility earth-text {
-  @apply text-[#6b705c] font-semibold tracking-wide;
-}
-
-
-
+.premium-card {
+  @apply bg-white rounded-2xl shadow-sm border border-pink-50 hover:shadow-xl hover:border-pink-200 transition-all duration-500;
+}
